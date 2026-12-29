@@ -1,6 +1,6 @@
 # מבוא למדעי הנתונים ולמידת מכונה – מחברות לתלמידים
 
-מחברות התלמיד של היחידה, בלוקים 2 עד 10. כל מחברת נפתחת ב־Colab בלחיצה, או רצה מקומית ב־Jupyter / VS Code.
+מחברות התלמיד של היחידה, בלוקים 1 עד 10. כל מחברת נפתחת ב־Colab בלחיצה, או רצה מקומית ב־Jupyter / VS Code.
 
 ## איך עובדים
 
@@ -9,6 +9,17 @@
 - ספריות: `pip install pandas numpy matplotlib seaborn scikit-learn imbalanced-learn`.
 
 בכל מחברת: הסבר בעברית, קוד הדגמה, תרגילים עם `# TODO` מסומנים ברמות (▂ ליבה, ▂▄ בינוני, ▂▄▆ מאתגר), ותא בדיקה שמדפיס ✓ כשהתשובה נכונה.
+
+## בלוק 1: פייתון ומבוא (מודולים M1–M8)
+
+- [M1_what_is_data_science](https://colab.research.google.com/github/adielKapah/ds-course/blob/main/block1/M1_what_is_data_science_student.ipynb) · [הורדה](https://raw.githubusercontent.com/adielKapah/ds-course/main/block1/M1_what_is_data_science_student.ipynb) – שיעור 1.1
+- [M2_notebooks_and_csv](https://colab.research.google.com/github/adielKapah/ds-course/blob/main/block1/M2_notebooks_and_csv_student.ipynb) · [הורדה](https://raw.githubusercontent.com/adielKapah/ds-course/main/block1/M2_notebooks_and_csv_student.ipynb) – שיעור 1.2
+- [M3_variables_and_conditions](https://colab.research.google.com/github/adielKapah/ds-course/blob/main/block1/M3_variables_and_conditions_student.ipynb) · [הורדה](https://raw.githubusercontent.com/adielKapah/ds-course/main/block1/M3_variables_and_conditions_student.ipynb) – שיעור 1.3
+- [M4_loops](https://colab.research.google.com/github/adielKapah/ds-course/blob/main/block1/M4_loops_student.ipynb) · [הורדה](https://raw.githubusercontent.com/adielKapah/ds-course/main/block1/M4_loops_student.ipynb) – שיעור 1.4
+- [M5_lists](https://colab.research.google.com/github/adielKapah/ds-course/blob/main/block1/M5_lists_student.ipynb) · [הורדה](https://raw.githubusercontent.com/adielKapah/ds-course/main/block1/M5_lists_student.ipynb) – שיעור 1.5
+- [M6_functions](https://colab.research.google.com/github/adielKapah/ds-course/blob/main/block1/M6_functions_student.ipynb) · [הורדה](https://raw.githubusercontent.com/adielKapah/ds-course/main/block1/M6_functions_student.ipynb) – שיעור 1.6
+- [M7_numpy](https://colab.research.google.com/github/adielKapah/ds-course/blob/main/block1/M7_numpy_student.ipynb) · [הורדה](https://raw.githubusercontent.com/adielKapah/ds-course/main/block1/M7_numpy_student.ipynb) – שיעור 1.7
+- [M8_intro_to_ml](https://colab.research.google.com/github/adielKapah/ds-course/blob/main/block1/M8_intro_to_ml_student.ipynb) · [הורדה](https://raw.githubusercontent.com/adielKapah/ds-course/main/block1/M8_intro_to_ml_student.ipynb) – שיעור 1.8
 
 ## בלוק 2: pandas
 
